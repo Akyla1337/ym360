@@ -202,7 +202,6 @@ ym360/
 │   ├── package.sh          # Упаковка ym360-deploy.zip
 │   └── gen_assets.py       # Генерация src/ui_assets.{c,h}
 ├── tests_host/             # Host-тесты парсинга/авторизации
-├── design/                 # Исходный макет интерфейса
 ├── prototype.html          # Автономный HTML-прототип интерфейса для браузера
 └── CMakeLists.txt
 ```
