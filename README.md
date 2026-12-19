@@ -12,17 +12,29 @@
 
 ## Скриншоты
 
-> Добавьте скриншоты в папку `docs/screenshots/` и раскомментируйте таблицу ниже.
+### Обычное оформление
 
-<!--
 | Главная | Профиль исполнителя |
 |---|---|
-| ![Главная](docs/screenshots/home.png) | ![Исполнитель](docs/screenshots/artist.png) |
+| ![Главная](docs/screenshots/normal/home.png) | ![Исполнитель](docs/screenshots/normal/artist.png) |
+| Моя волна | Чарт |
+| ![Моя волна](docs/screenshots/normal/my-wave.png) | ![Чарт](docs/screenshots/normal/chart.png) |
+| Мне нравится | Поиск |
+| ![Мне нравится](docs/screenshots/normal/liked.png) | ![Поиск](docs/screenshots/normal/search.png) |
+| Тексты песен | Настройки |
+| ![Тексты песен](docs/screenshots/normal/lyrics.png) | ![Настройки](docs/screenshots/normal/settings.png) |
 
-| Тексты песен | Настройки / зимний режим |
+### Зимнее оформление
+
+| Главная | Профиль исполнителя |
 |---|---|
-| ![Тексты](docs/screenshots/lyrics.png) | ![Зимний режим](docs/screenshots/settings.png) |
--->
+| ![Главная в зимнем оформлении](docs/screenshots/winter/home.png) | ![Исполнитель в зимнем оформлении](docs/screenshots/winter/artist.png) |
+| Моя волна | Чарт |
+| ![Моя волна в зимнем оформлении](docs/screenshots/winter/my-wave.png) | ![Чарт в зимнем оформлении](docs/screenshots/winter/chart.png) |
+| Мне нравится | Поиск |
+| ![Мне нравится в зимнем оформлении](docs/screenshots/winter/liked.png) | ![Поиск в зимнем оформлении](docs/screenshots/winter/search.png) |
+| Тексты песен | Настройки |
+| ![Тексты песен в зимнем оформлении](docs/screenshots/winter/lyrics.png) | ![Настройки в зимнем оформлении](docs/screenshots/winter/settings.png) |
 
 ---
 
